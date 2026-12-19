@@ -214,6 +214,8 @@ build command to `npm run build`, output directory to `dist`, and configure
 direct navigation to client-side routes.
 
 The backend has a Dockerfile and Render Blueprint in the repository root.
+The Blueprint uses Render's Free web-service plan in Singapore; free services
+can spin down when idle and may take about a minute to wake on the next request.
 Configure `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, and
 `SPRING_DATASOURCE_PASSWORD` in Render with credentials for an external managed
 MySQL database. Set `APP_CORS_ALLOWED_ORIGINS` to the exact HTTPS Vercel
